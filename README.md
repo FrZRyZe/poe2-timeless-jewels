@@ -109,3 +109,13 @@ below(n):
 The leader determines the Keystone. Neither key includes the leader.
 
 Undying Hate can add stats to conquered passives. Apply any explicit Notable override after rolling the base replacements. Identifying the affected node, calculating Tribute and evaluating damage are separate steps.
+
+
+## Data
+
+Precomputed Notable replacements for every seed across all 60 jewel sockets on the 1.0 tree.
+
+- [Heroic Tragedy (7,901 seeds)](data/predictions/heroic-tragedy.zip)
+- [Undying Hate (30,899 seeds)](data/predictions/undying-hate.zip)
+
+2,328,000 seed/socket combinations in total. Keystone and jewel-specific modifiers are not included.
