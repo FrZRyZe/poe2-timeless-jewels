@@ -119,3 +119,15 @@ Precomputed Notable replacements for every seed across all 60 jewel sockets on t
 - [Undying Hate (30,899 seeds)](data/predictions/undying-hate.zip)
 
 2,328,000 seed/socket combinations in total. Keystone and jewel-specific modifiers are not included.
+
+## License and credit
+
+You can use, modify and redistribute this work for free, including in commercial and closed-source projects. Keep the [license and copyright notice](LICENSE) with copies or substantial portions of the work.
+
+If you share a project that uses this work, including a hosted website or API, **visibly credit FrZRyZe and link to this repository**. Put the credit somewhere users can easily find it, such as your Credits or About page, README or documentation. You can copy this Markdown directly.
+
+```markdown
+Timeless Jewel calculations by [FrZRyZe](https://github.com/FrZRyZe/poe2-timeless-jewels).
+```
+
+The [Timeless Jewel Attribution License](LICENSE) covers FrZRyZe's original contributions. Third-party material, including Grinding Gear Games' game content, remains subject to its owners' rights and terms.
